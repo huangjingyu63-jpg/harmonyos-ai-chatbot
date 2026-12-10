@@ -1,0 +1,8 @@
+{
+  "name": "harmonyos-ai-chatbot",
+  "version": "1.0.0",
+  "description": "鸿蒙 AI 对话机器人",
+  "main": "",
+  "license": "MIT",
+  "dependencies": {}
+}

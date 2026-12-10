@@ -1,0 +1,6 @@
+{
+  "string": [
+    { "name": "EntryAbility_desc", "value": "AI 对话机器人" },
+    { "name": "EntryAbility_label", "value": "AI聊天机器人" }
+  ]
+}
